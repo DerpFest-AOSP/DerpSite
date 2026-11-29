@@ -40,12 +40,8 @@ const Navbar = () => {
   return (
     <nav className="navbar shadow-md relative z-[70]" aria-label="Main navigation">
       <div className="flex-1">
-        <Link to="/" className="btn btn-ghost text-xl">
-          <img 
-            src="/img/logo.png" 
-            alt="DerpFest Logo" 
-            className="h-7 mr-2 transition-all duration-300 hover:scale-105" 
-          />
+        <Link to="/" className="navbar-brand" aria-label="DerpFest home">
+          <span className="navbar-logo" aria-hidden="true"></span>
         </Link>
       </div>
       
@@ -56,7 +52,7 @@ const Navbar = () => {
             <li key={index}>
               <Link 
                 to={item.path}
-                className="px-4 py-2 rounded-lg transition-all duration-300 hover:bg-white/20 active:bg-white/30"
+                className="px-4 py-2 rounded-lg transition-colors duration-200 hover:bg-black/10 active:bg-black/15"
               >
                 {item.title}
               </Link>
@@ -97,7 +93,7 @@ const Navbar = () => {
 
       {/* Mobile Menu Content */}
       <div 
-        className={`mobile-menu fixed top-0 left-0 right-0 bottom-0 z-[60] bg-gradient-to-b from-[#33bbff] to-[#1de099] shadow-2xl pt-20 pb-10 ${
+        className={`mobile-menu fixed top-0 left-0 right-0 bottom-0 z-[60] bg-[#101214] pt-20 pb-10 ${
           isMobileMenuOpen ? 'mobile-menu-open' : ''
         }`}
         style={{ height: '100vh', width: '100vw' }}

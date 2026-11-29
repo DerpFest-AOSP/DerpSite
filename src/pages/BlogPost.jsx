@@ -19,13 +19,7 @@ const BlogPost = () => {
   const Body = postBodies[post.slug]
 
   return (
-    <div className="relative overflow-hidden">
-      <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <div className="absolute top-10 left-6 w-64 h-64 bg-gradient-to-r from-[#33bbff] to-[#1de099] rounded-full mix-blend-multiply filter blur-xl opacity-15 animate-pulse"></div>
-        <div className="absolute top-48 right-8 w-80 h-80 bg-gradient-to-r from-[#1de099] to-[#33bbff] rounded-full mix-blend-multiply filter blur-xl opacity-15 animate-pulse" style={{ animationDelay: '2s' }}></div>
-      </div>
-
-      <article className="relative z-10 py-10 px-4 max-w-3xl mx-auto">
+      <article className="df-page df-page-narrow">
         <Link
           to="/blog"
           className="inline-flex items-center gap-2 text-white/55 hover:text-white transition-colors duration-300 mb-8"
@@ -56,7 +50,7 @@ const BlogPost = () => {
               DerpFest Team
             </span>
           )}
-          <span className="inline-flex items-center gap-1.5 text-[#1de099]">
+          <span className="inline-flex items-center gap-1.5 text-[#8b98a5]">
             <CalendarIcon />
             {formatPostDate(post.date, 'long')}
           </span>
@@ -68,7 +62,6 @@ const BlogPost = () => {
 
         {Body ? <Body /> : null}
       </article>
-    </div>
   )
 }
 
@@ -173,12 +166,12 @@ function NovemberBody() {
         That is not all of it. The <Link to="/changelog">Changelog</Link> has every line since October 18.
       </p>
 
-      <div className="bg-gradient-to-r from-white/5 to-white/10 backdrop-blur-sm border border-white/10 rounded-2xl shadow-xl p-6 md:p-8 mt-10">
+      <div className="df-panel p-6 md:p-8 mt-10">
         <h2 className="!mt-0">Get the source</h2>
         <p>
           Initialize against the Android 17 branch of the official manifest:
         </p>
-        <div className="bg-black/50 backdrop-blur-sm border border-white/10 rounded-xl p-4 overflow-x-auto">
+        <div className="df-code">
           <pre className="text-sm text-gray-300 font-mono whitespace-pre-wrap break-all">
             <code>
 {`repo init -u https://github.com/DerpFest-AOSP/android_manifest.git -b 17 --git-lfs
@@ -325,12 +318,12 @@ function OctoberBody() {
         That is far from all of it. The <Link to="/changelog">Changelog</Link> has every fix since September 21.
       </p>
 
-      <div className="bg-gradient-to-r from-white/5 to-white/10 backdrop-blur-sm border border-white/10 rounded-2xl shadow-xl p-6 md:p-8 mt-10">
+      <div className="df-panel p-6 md:p-8 mt-10">
         <h2 className="!mt-0">Get the source</h2>
         <p>
           Initialize against the Android 17 branch of the official manifest:
         </p>
-        <div className="bg-black/50 backdrop-blur-sm border border-white/10 rounded-xl p-4 overflow-x-auto">
+        <div className="df-code">
           <pre className="text-sm text-gray-300 font-mono whitespace-pre-wrap break-all">
             <code>
 {`repo init -u https://github.com/DerpFest-AOSP/android_manifest.git -b 17 --git-lfs
@@ -492,12 +485,12 @@ function MidSeptemberBody() {
         Recovery still had the old logo. It sat like that for a long time. This drop finally puts current DerpFest branding on it — the owl, the wordmark, a Recovery pill, DerpFest v17 Official on the device line. It finally looks like it belongs on the same device as the rest of DerpFest.
       </p>
 
-      <div className="bg-gradient-to-r from-white/5 to-white/10 backdrop-blur-sm border border-white/10 rounded-2xl shadow-xl p-6 md:p-8 mt-10">
+      <div className="df-panel p-6 md:p-8 mt-10">
         <h2 className="!mt-0">Get the source</h2>
         <p>
           Initialize against the Android 17 branch of the official manifest:
         </p>
-        <div className="bg-black/50 backdrop-blur-sm border border-white/10 rounded-xl p-4 overflow-x-auto">
+        <div className="df-code">
           <pre className="text-sm text-gray-300 font-mono whitespace-pre-wrap break-all">
             <code>
 {`repo init -u https://github.com/DerpFest-AOSP/android_manifest.git -b 17 --git-lfs
@@ -721,12 +714,12 @@ function Android17Body() {
         did the actual work of wiring Smartspacer into AOSP Launcher3 as a native client. We ported that integration into DerpFest Launcher. Install Smartspacer, pick your targets, and At a Glance on the DerpFest home screen is the upgraded one.
       </p>
 
-      <div className="bg-gradient-to-r from-white/5 to-white/10 backdrop-blur-sm border border-white/10 rounded-2xl shadow-xl p-6 md:p-8 mt-10">
+      <div className="df-panel p-6 md:p-8 mt-10">
         <h2 className="!mt-0">Get the source</h2>
         <p>
           Initialize against the Android 17 branch of the official manifest:
         </p>
-        <div className="bg-black/50 backdrop-blur-sm border border-white/10 rounded-xl p-4 overflow-x-auto">
+        <div className="df-code">
           <pre className="text-sm text-gray-300 font-mono whitespace-pre-wrap break-all">
             <code>
 {`repo init -u https://github.com/DerpFest-AOSP/android_manifest.git -b 17 --git-lfs
@@ -750,18 +743,12 @@ repo sync`}
 function PhoneShot({ src, alt, caption, wide = false, landscape = false }) {
   return (
     <figure className={wide ? 'w-full max-w-sm' : 'w-full'}>
-      <div
-        className={`bg-gradient-to-br from-[#33bbff] to-[#1de099] p-1 shadow-2xl ${
-          landscape ? 'rounded-2xl' : 'rounded-3xl'
-        }`}
-      >
-        <img
-          src={src}
-          alt={alt}
-          className={`w-full h-auto bg-black ${landscape ? 'rounded-[0.9rem]' : 'rounded-[1.35rem]'}`}
-          draggable="false"
-        />
-      </div>
+      <img
+        src={src}
+        alt={alt}
+        className={`w-full h-auto bg-black border border-white/10 ${landscape ? 'rounded-lg' : 'rounded-2xl'}`}
+        draggable="false"
+      />
       {caption && (
         <figcaption className="mt-3 text-sm text-white/50 leading-relaxed text-center">
           {caption}
@@ -774,20 +761,18 @@ function PhoneShot({ src, alt, caption, wide = false, landscape = false }) {
 function PhoneVideo({ src, poster, label, caption }) {
   return (
     <figure className="w-full max-w-sm">
-      <div className="bg-gradient-to-br from-[#33bbff] to-[#1de099] p-1 shadow-2xl rounded-3xl">
-        <video
-          src={src}
-          poster={poster}
-          aria-label={label}
-          className="w-full h-auto bg-black rounded-[1.35rem]"
+      <video
+        src={src}
+        poster={poster}
+        aria-label={label}
+        className="w-full h-auto bg-black border border-white/10 rounded-2xl"
           autoPlay
           muted
           loop
           playsInline
           controls
-          preload="metadata"
-        />
-      </div>
+        preload="metadata"
+      />
       {caption && (
         <figcaption className="mt-3 text-sm text-white/50 leading-relaxed text-center">
           {caption}

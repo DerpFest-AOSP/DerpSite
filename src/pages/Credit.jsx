@@ -16,7 +16,7 @@ const Credit = () => {
                         <p>{credit.description}</p>
                         <div className="card-actions justify-end">
                            <a href={credit.github} target="_blank">
-                              <button className="btn btn-ghost hover:border-0 bg-gradient-to-r from-[#33bbff] to-[#1de099]">GitHub</button>
+                              <button className="df-btn df-btn-primary">GitHub</button>
                            </a>
                            <a href={credit.telegram} target="_blank">
                               <button className="btn ">Telegram</button>

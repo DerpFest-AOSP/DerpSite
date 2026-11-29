@@ -1,14 +1,71 @@
 .navbar {
-  background: linear-gradient(135deg, #33bbff, #1de099);
-  color: white;
-  transition: all 0.3s ease;
-  backdrop-filter: blur(20px);
-  box-shadow: 0 8px 32px rgba(51, 187, 255, 0.2);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  background: var(--df-gradient);
+  color: var(--df-on-gradient);
+  border-bottom: 1px solid color-mix(in srgb, var(--df-on-gradient) 18%, transparent);
 }
 
-.navbar .btn:hover {
-  color: white;
+.navbar a,
+.navbar .btn,
+.hamburger {
+  color: var(--df-on-gradient);
+}
+
+.navbar .btn:hover,
+.navbar a:hover {
+  color: var(--df-on-gradient);
+}
+
+.navbar-brand {
+  display: inline-flex;
+  align-items: center;
+  margin-inline: 0.15rem;
+  padding: 0.28rem 0.4rem;
+  text-decoration: none;
+  background-color: transparent;
+  border-radius: 2px;
+  transition: background-color 0.16s ease;
+}
+
+.navbar-brand:hover,
+.navbar-brand:focus-visible {
+  background-color: var(--color-base-100);
+}
+
+.navbar-brand:focus-visible {
+  outline: 2px solid var(--df-on-gradient);
+  outline-offset: 3px;
+}
+
+.navbar-logo {
+  position: relative;
+  display: block;
+  height: 1.75rem;
+  aspect-ratio: 506 / 82;
+  background-color: var(--df-on-gradient);
+  -webkit-mask: url(/img/logo.png) center / contain no-repeat;
+  mask: url(/img/logo.png) center / contain no-repeat;
+}
+
+.navbar-logo::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: var(--df-gradient);
+  opacity: 0;
+  transition: opacity 0.16s ease;
+}
+
+.navbar-brand:hover .navbar-logo::before,
+.navbar-brand:focus-visible .navbar-logo::before {
+  opacity: 1;
+}
+
+.mobile-menu,
+.mobile-menu a,
+.mobile-menu .btn,
+.mobile-menu a:hover,
+.mobile-menu .btn:hover {
+  color: #fff;
 }
 
 .mobile-menu {

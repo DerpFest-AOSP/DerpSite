@@ -7,7 +7,7 @@ const Footer = () => {
          <footer className="footer sm:footer-horizontal bg-base-200 text-base-content md:p-10 p-6">
             <aside>
                <p className="leading-7">
-                  <span className="text-3xl text-transparent font-bold bg-clip-text bg-gradient-to-r from-[#33bbff] to-[#1de099]">DerpFest</span>
+                  <span className="text-3xl font-bold text-white">DerpFest</span>
                   <br />
                   © 2020 - {new Date().getFullYear()} DerpFest AOSP. All Rights reserved
                   <br />

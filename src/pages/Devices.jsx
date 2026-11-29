@@ -178,7 +178,7 @@ export default function Devices() {
     <section className="devices-w devices-page">
       <header className="devices-hero" aria-hidden>
         <div className="devices-hero-inner">
-          <h1 className="devices-title"><span className="devices-colored-a">DerpFest Downloads</span></h1>
+          <h1 className="devices-title">DerpFest Downloads</h1>
           <p className="devices-sub">
             Find your device and download official DerpFest custom ROM builds for Android phones and tablets.
           </p>

@@ -47,18 +47,12 @@ const Changelog = () => {
   }
 
   return (
-    <div className="relative overflow-hidden">
-      <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <div className="absolute top-16 left-8 w-72 h-72 bg-gradient-to-r from-[#33bbff] to-[#1de099] rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-pulse"></div>
-        <div className="absolute top-40 right-8 w-96 h-96 bg-gradient-to-r from-[#1de099] to-[#33bbff] rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-pulse" style={{ animationDelay: '2s' }}></div>
-      </div>
-
-      <div className="relative z-10 py-12 px-4 max-w-6xl mx-auto">
+    <div className="df-page">
         <header className="mb-10 md:mb-14">
-          <h1 className="text-5xl md:text-7xl font-bold leading-tight mb-5">
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#33bbff] to-[#1de099] gradient-shift">Changelog</span>
+          <h1 className="text-5xl md:text-6xl font-bold tracking-tight text-white leading-tight mb-5">
+            Changelog
           </h1>
-          <p className="text-lg md:text-xl text-gray-300 max-w-2xl leading-relaxed">
+          <p className="text-lg md:text-xl text-[#a8b3bf] max-w-2xl leading-relaxed">
             Dated changes that have landed in the DerpFest source.
           </p>
         </header>
@@ -66,7 +60,7 @@ const Changelog = () => {
         <div className="lg:grid lg:grid-cols-[200px_1fr] lg:gap-10">
           <aside className="hidden lg:block">
             <nav className="sticky top-8" aria-label="Changelog dates">
-              <h2 className="text-xs font-semibold uppercase tracking-wider text-white/40 mb-3">Jump to</h2>
+              <h2 className="text-sm text-white/50 mb-3">Dates</h2>
               <ul className="space-y-1 max-h-[calc(100vh-6rem)] overflow-y-auto pr-2">
                 {days.map((day) => (
                   <li key={day.date}>
@@ -96,14 +90,14 @@ const Changelog = () => {
                   value={query}
                   onChange={(event) => setQuery(event.target.value)}
                   placeholder="Search changes, e.g. DerpLauncher or lyrics"
-                  className="w-full rounded-2xl bg-white/5 border border-white/10 pl-11 pr-4 py-3 text-white placeholder:text-white/40 focus:outline-none focus:border-[#33bbff]/60 focus:bg-white/10 transition-colors duration-200"
+                  className="w-full rounded-lg bg-[#171b20] border border-white/10 pl-11 pr-4 py-3 text-white placeholder:text-white/40 focus:outline-none focus:border-[#33bbff]"
                 />
               </label>
               {!isSearching && (
                 <button
                   type="button"
                   onClick={() => setOpenDates(allOpen ? new Set() : new Set(days.map((day) => day.date)))}
-                  className="rounded-2xl border border-white/10 bg-white/5 px-5 py-3 text-sm font-medium text-white/80 hover:bg-white/10 hover:text-white transition-colors duration-200"
+                  className="rounded-lg border border-white/15 bg-[#171b20] px-5 py-3 text-sm font-medium text-white/80 hover:border-[#33bbff] hover:text-white"
                 >
                   {allOpen ? 'Collapse all' : 'Expand all'}
                 </button>
@@ -130,13 +124,12 @@ const Changelog = () => {
             </ol>
 
             {isSearching && visibleDays.length === 0 && (
-              <p className="rounded-3xl bg-white/5 border border-white/10 p-8 text-center text-white/60">
+              <p className="df-panel p-8 text-center text-white/60">
                 No changes match “{query.trim()}”.
               </p>
             )}
           </div>
         </div>
-      </div>
     </div>
   )
 }
@@ -146,7 +139,7 @@ function DayCard({ day, open, locked, onToggle, highlight }) {
   const panelId = `changes-${day.date}`
 
   return (
-    <li id={day.date} className="scroll-mt-6 rounded-3xl bg-white/5 border border-white/10 backdrop-blur-md shadow-xl overflow-hidden">
+    <li id={day.date} className="scroll-mt-6 df-panel overflow-hidden">
       <h2>
         <button
           type="button"
@@ -154,9 +147,8 @@ function DayCard({ day, open, locked, onToggle, highlight }) {
           disabled={locked}
           aria-expanded={open}
           aria-controls={panelId}
-          className="w-full flex items-start gap-4 p-5 md:p-6 text-left enabled:hover:bg-white/5 transition-colors duration-200"
+          className="w-full flex items-start gap-4 p-5 md:p-6 text-left enabled:hover:bg-white/5"
         >
-          <span className="mt-2 h-3 w-3 shrink-0 rounded-full bg-gradient-to-r from-[#33bbff] to-[#1de099]"></span>
           <span className="flex-1 min-w-0">
             <span className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
               <span className="text-xl md:text-2xl font-bold text-white">{formatPostDate(day.date, 'long')}</span>
@@ -172,14 +164,14 @@ function DayCard({ day, open, locked, onToggle, highlight }) {
 
       <div id={panelId} className={`grid transition-[grid-template-rows] duration-300 ease-out ${open ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]'}`}>
         <div className="overflow-hidden" inert={!open}>
-          <ul className="space-y-3 px-5 pb-6 md:px-6 md:pb-8 md:pl-[3.25rem]">
+          <ul className="space-y-3 px-5 pb-6 md:px-6 md:pb-8">
             {day.changes.map((change) => {
               const { component, text } = splitChange(change)
               return (
                 <li key={change} className="flex flex-wrap items-baseline gap-x-2 gap-y-1 text-white/80 leading-relaxed">
                   <span aria-hidden="true" className="text-[#1de099]">•</span>
                   {component && (
-                    <span className="rounded-md bg-[#33bbff]/15 border border-[#33bbff]/30 px-2 py-0.5 text-xs font-semibold text-[#33bbff]">
+                    <span className="text-sm font-semibold text-[#33bbff]">
                       <Highlight text={component} query={highlight} />
                     </span>
                   )}

@@ -3,47 +3,46 @@ import { useRef, useEffect } from 'react';
 const Screenshots = () => {
   const carouselRef = useRef(null);
   const images = Array.from({ length: 17 }, (_, i) => `./img/screens/screen${i + 1}.png`);
-  
+
   useEffect(() => {
     const carousel = carouselRef.current;
     if (!carousel) return;
-    
+
     const handleScroll = () => {
       const indicators = document.querySelectorAll('.scroll-indicator');
       const scrollPercentage = carousel.scrollLeft / (carousel.scrollWidth - carousel.clientWidth);
-      const activeIndex = Math.floor(scrollPercentage * (images.length - 1));
-      
+      const activeIndex = Math.round(scrollPercentage * (images.length - 1));
+
       indicators.forEach((indicator, index) => {
-        indicator.style.width = index === activeIndex ? '32px' : '8px';
-        indicator.style.opacity = index === activeIndex ? '1' : '0.6';
+        indicator.style.width = index === activeIndex ? '24px' : '8px';
+        indicator.style.opacity = index === activeIndex ? '1' : '0.35';
       });
     };
-    
+
     carousel.addEventListener('scroll', handleScroll);
-    handleScroll(); 
-    
+    handleScroll();
+
     return () => carousel.removeEventListener('scroll', handleScroll);
   }, [images.length]);
 
+  const scrollByCard = (direction) => {
+    carouselRef.current?.scrollBy({ left: direction * 320, behavior: 'smooth' });
+  };
+
   return (
-    <div className="py-12 px-4 max-w-7xl mx-auto animate-fade-in">
-      <div className="text-center mb-16">
-        <h1 className="text-5xl md:text-6xl font-bold mb-4 bg-gradient-to-r from-[#33bbff] to-[#1de099] bg-clip-text text-transparent gradient-shift">
+    <div className="py-12 px-4 max-w-6xl mx-auto">
+      <header className="mb-10">
+        <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-white mb-3">
           Screenshots
         </h1>
-        <p className="text-xl text-gray-300">Experience DerpFest through our screenshots</p>
-      </div>
-      
-      <div className="relative group">
-        {/* Desktop scroll hint */}
-        <div className="hidden md:block absolute top-4 right-4 z-10 bg-black/50 backdrop-blur-sm text-white text-xs px-3 py-1 rounded-full">
-          ← Scroll to see more →
-        </div>
-        
-        <div 
+        <p className="text-lg text-[#a8b3bf]">System UI, launcher, and settings.</p>
+      </header>
+
+      <div className="relative">
+        <div
           ref={carouselRef}
-          className="flex overflow-x-auto scroll-smooth snap-x snap-mandatory space-x-6 pb-8 hide-scrollbar carouselFadeIn cursor-grab active:cursor-grabbing"
-          style={{ 
+          className="flex overflow-x-auto scroll-smooth snap-x snap-mandatory gap-4 pb-8 hide-scrollbar"
+          style={{
             scrollbarWidth: 'none',
             msOverflowStyle: 'none',
             scrollSnapType: 'x mandatory',
@@ -51,83 +50,54 @@ const Screenshots = () => {
           }}
         >
           {images.map((img, index) => (
-            <div 
-              key={index}
-              className="flex-shrink-0 snap-center transition-all duration-300 ease-out hover:scale-105"
-              style={{
-                width: 'min(85vw, 300px)',
-                perspective: '1000px'
-              }}
+            <div
+              key={img}
+              className="flex-shrink-0 snap-center"
+              style={{ width: 'min(85vw, 280px)' }}
             >
-              <div className="bg-gradient-to-br from-[#33bbff] to-[#1de099] p-1 rounded-3xl shadow-2xl h-full hover:shadow-[#33bbff]/25 transition-all duration-500">
-                <div className="relative overflow-hidden rounded-2xl shadow-lg border-2 border-white/20 h-full backdrop-blur-sm">
-                  <div className="relative group">
-                    <img 
-                      src={img}
-                      alt={`App screenshot ${index + 1}`}
-                      className="w-full h-full object-cover transform transition-all duration-700 group-hover:scale-110 group-hover:rotate-1"
-                      loading="lazy"
-                      style={{ aspectRatio: '1080/2412' }}
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex items-end p-4">
-                      <div className="flex items-center space-x-2">
-                        <span className="text-white text-sm font-semibold bg-gradient-to-r from-[#33bbff] to-[#1de099] px-3 py-1 rounded-full shadow-lg">
-                          Screen {index + 1}
-                        </span>
-                        <div className="w-2 h-2 bg-[#1de099] rounded-full animate-pulse"></div>
-                      </div>
-                    </div>
-                    <div className="absolute top-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                      <div className="w-3 h-3 bg-white/20 rounded-full backdrop-blur-sm"></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
+              <img
+                src={img}
+                alt={`DerpFest screenshot ${index + 1}`}
+                className="w-full h-auto rounded-2xl border border-white/10 bg-black"
+                loading="lazy"
+                draggable="false"
+                style={{ aspectRatio: '1080/2412' }}
+              />
             </div>
           ))}
         </div>
-        
-        {/* Scroll indicators */}
-        <div className="absolute bottom-2 left-1/2 transform -translate-x-1/2 flex space-x-2">
+
+        <div className="flex justify-center gap-1.5">
           {images.map((_, i) => (
-            <div 
+            <div
               key={i}
-              className="scroll-indicator h-2 bg-gradient-to-r from-[#33bbff] to-[#1de099] rounded-full transition-all duration-300 ease-out shadow-lg"
-              style={{ width: i === 0 ? '32px' : '8px', opacity: i === 0 ? 1 : 0.6 }}
+              className="scroll-indicator h-1.5 bg-[#33bbff] rounded-full"
+              style={{ width: i === 0 ? '24px' : '8px', opacity: i === 0 ? 1 : 0.35 }}
             />
           ))}
         </div>
-        
-        {/* Navigation arrows for desktop */}
-        <button 
-          className="hidden md:block absolute left-4 top-1/2 transform -translate-y-1/2 bg-black/50 hover:bg-black/70 backdrop-blur-sm text-white p-3 rounded-full transition-all duration-300 z-10"
-          onClick={() => {
-            if (carouselRef.current) {
-              carouselRef.current.scrollBy({ left: -320, behavior: 'smooth' });
-            }
-          }}
+
+        <button
+          type="button"
+          className="hidden md:flex absolute left-2 top-1/2 -translate-y-1/2 items-center justify-center bg-[#171b20] border border-white/15 text-white w-10 h-10 rounded-full z-10 hover:border-[#33bbff]"
+          aria-label="Previous screenshot"
+          onClick={() => scrollByCard(-1)}
         >
-          <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
           </svg>
         </button>
-        
-        <button 
-          className="hidden md:block absolute right-4 top-1/2 transform -translate-y-1/2 bg-black/50 hover:bg-black/70 backdrop-blur-sm text-white p-3 rounded-full transition-all duration-300 z-10"
-          onClick={() => {
-            if (carouselRef.current) {
-              carouselRef.current.scrollBy({ left: 320, behavior: 'smooth' });
-            }
-          }}
+
+        <button
+          type="button"
+          className="hidden md:flex absolute right-2 top-1/2 -translate-y-1/2 items-center justify-center bg-[#171b20] border border-white/15 text-white w-10 h-10 rounded-full z-10 hover:border-[#33bbff]"
+          aria-label="Next screenshot"
+          onClick={() => scrollByCard(1)}
         >
-          <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
           </svg>
         </button>
-
-        {/* Gradient fade effect */}
-        <div className="absolute inset-y-0 left-0 w-16 bg-gradient-to-r from-[#0f0f23] to-transparent pointer-events-none"></div>
-        <div className="absolute inset-y-0 right-0 w-16 bg-gradient-to-l from-[#0f0f23] to-transparent pointer-events-none"></div>
       </div>
     </div>
   );

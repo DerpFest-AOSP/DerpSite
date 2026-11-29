@@ -5,22 +5,18 @@
 }
 
 .contribution-notice-box {
-   border-radius: 1rem;
+   border-radius: 12px;
    border: 1px solid rgba(255, 255, 255, 0.12);
-   background: linear-gradient(135deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0.03));
-   backdrop-filter: blur(12px);
-   box-shadow: 0 8px 24px rgba(2, 6, 23, 0.35);
+   background: #171b20;
    padding: 1rem 1.25rem;
-   text-align: center;
+   text-align: left;
 }
 
 .contribution-notice-title {
    margin: 0;
-   font-size: 0.875rem;
-   font-weight: 700;
-   letter-spacing: 0.04em;
-   text-transform: uppercase;
-   color: rgba(255, 255, 255, 0.55);
+   font-size: 0.95rem;
+   font-weight: 600;
+   color: #fff;
 }
 
 .contribution-notice-text {
@@ -34,14 +30,11 @@
    display: inline-block;
    font-size: 0.875rem;
    font-weight: 600;
-   color: transparent;
-   background: linear-gradient(90deg, #33bbff, #1de099);
-   background-clip: text;
-   -webkit-background-clip: text;
-   transition: opacity 0.2s ease;
+   color: #33bbff;
+   text-underline-offset: 3px;
 }
 
 .contribution-notice-link:hover {
-   opacity: 0.85;
+   color: #8fd8ff;
    text-decoration: underline;
 }
