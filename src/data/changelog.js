@@ -1,4 +1,6 @@
 // Prefix a change with "Component: " to show it as a tag on the changelog page.
+import generated from './changelog.generated.json'
+
 export const changelog = [
   {
     date: '2026-11-16',
@@ -342,7 +344,9 @@ export const changelog = [
 ]
 
 export function getSortedChangelog() {
-  return [...changelog].sort((a, b) => (a.date < b.date ? 1 : -1))
+  const written = new Set(changelog.map((day) => day.date))
+  const collected = (generated.days || []).filter((day) => !written.has(day.date))
+  return [...changelog, ...collected].sort((a, b) => (a.date < b.date ? 1 : -1))
 }
 
 export function splitChange(change) {
