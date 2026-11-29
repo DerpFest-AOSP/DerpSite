@@ -1,5 +1,149 @@
 {
   "since": "2026-11-17",
-  "generatedAt": null,
-  "days": []
+  "generatedAt": "2026-11-29T22:46:26.129Z",
+  "days": [
+    {
+      "date": "2026-11-23",
+      "source": "commits",
+      "changes": [
+        "recovery: Increase required memory for installer when caching sideload",
+        "overlay: Increase config_minNumVisibleRecentTasks to 30",
+        "fontage: Drop Roundheads and ScrapItUp clock fonts",
+        "fontage: Stop treating NDot 57 as a Nothing Dot weight",
+        "vendor/overlay: Revert \"overlay: Add overlay for hiding clock and smartspace\"",
+        "overlay: Declare the Arvo families the overlay uses",
+        "overlay: Clear Inter headline font features",
+        "SystemUI: Paint pitch black surfaces when blur is disabled",
+        "SystemUI: Match quick pulldown to the legacy shade",
+        "fontage: Register Dotcom and V5 Prophit",
+        "fontage: Register the Arvo family",
+        "fontage: Fix Atkinson Hyperlegible medium headline names",
+        "fontage: List every Inter weight step",
+        "SystemUI: Keep the shade and volume surfaces black with pitch black",
+        "SystemUI: Bring back quick pulldown with the scene container",
+        "external/exfatprogs: libexfat, mkfs: Fix android build"
+      ]
+    },
+    {
+      "date": "2026-11-22",
+      "source": "commits",
+      "changes": [
+        "manifest: Fork vendor qcom healthd-ext",
+        "healthd-ext: Fill OnePlus charge counter and ETA",
+        "healthd-ext: Scale OnePlus battery current to microamps",
+        "SystemUI: Move the internet speed indicator out of the tuner",
+        "vendor: Override the GMS notification assistant with a product RRO",
+        "config: Build DerpFest Changelog app",
+        "Settings: Open Changelog from the About phone header",
+        "DerpFestCustomizations: Improve Obscura configuration controls",
+        "DerpFestCustomizations: Harden Obscura saves",
+        "DerpFestParts: Add an internet speed status bar page",
+        "external/llama.cpp: llama.cpp: Keep arm64 on the baseline ABI",
+        "DerpSummarizer: Retry assistant activation until it sticks",
+        "DerpSummarizer: Pin the model catalog in the apk",
+        "DerpSummarizer: Default to Qwen2.5 0.5B",
+        "libperfmgr: sepolicy: Drop pixelstats service rule",
+        "Updater: Update translations",
+        "Updater: Fix malformed ga-IE date strings",
+        "Updater: Open Changelog app from Recent changes",
+        "Changelog: Add German translations",
+        "Changelog: Add a README",
+        "Changelog: Show the truncation notice only for the period it affects",
+        "Changelog: Show an error when a device response can't be read",
+        "Changelog: Skip GitHub commits that aren't on the tracked branch",
+        "Changelog: Keep every device repository that shares a name",
+        "Changelog: Hide this device when it is not watched",
+        "Changelog: Keep the open screen when the activity is recreated",
+        "Changelog: Expand search results the same way as the list",
+        "Changelog: Take the version name from the commit",
+        "Changelog: Paint the version row like the rest of About",
+        "Changelog: Swap the list when the filter changes",
+        "Changelog: Slide the toolbar with the page change",
+        "Changelog: Open the sheet frost slightly",
+        "Settings: Link the on-device summary model from Notification summaries",
+        "manifest: Track DerpSummarizer and llama.cpp",
+        "vendor: Add opt-in on-device notification summaries"
+      ]
+    },
+    {
+      "date": "2026-11-21",
+      "source": "commits",
+      "changes": [
+        "java: Run local r8 in highmem_pool",
+        "Changelog: Remove the launcher icon",
+        "manifest: Track Changelog",
+        "Changelog: Ignore the Kotlin compiler cache",
+        "DisplayManagerService: Route follower brightness to the lead display",
+        "SystemUI: Make the brightness slider follow the shade display",
+        "SystemUI: Pass the context to the brightness repository test",
+        "Changelog: Use the cookie mark on the splash screen",
+        "Changelog: Blur the floating toolbar",
+        "Changelog: Pin the running device's repositories",
+        "SystemUI: Auto-hide transient taskbars on connected displays",
+        "SystemUI: Propagate IME state to connected display taskbars",
+        "Obscura: Hide MANAGE_OBSCURA from the system API",
+        "sepolicy: Let zygote read the installed fonts in /data/fonts",
+        "Changelog: Blur bottom sheets",
+        "Obscura: Add AppControlController tests",
+        "Obscura: Apply configuration atomically",
+        "Obscura: Avoid recursive lookups in SettingsProvider",
+        "Obscura: Protect configuration and isolate policies by user",
+        "frameworks/base: fixup! SystemUI: Rotate keyguard UDFPS icon with the display"
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "source": "commits",
+      "changes": [
+        "DerpSummarizer: Also take over from Android System Intelligence",
+        "external/llama.cpp: Import llama.cpp v1.0.0 (b1b770d) for on-device notification summaries",
+        "Changelog: Hide the floating toolbar on scroll",
+        "Changelog: Add DerpFest branding",
+        "DerpSummarizer: On-device notification summaries",
+        "Changelog: Highlight new changes",
+        "Changelog: Add settings screen",
+        "Changelog: Add devices screen",
+        "Changelog: Add search",
+        "Changelog: Add filters and floating toolbar",
+        "Changelog: Add change details sheet",
+        "Changelog: Implement changelog screen",
+        "Changelog: Add changelog repository with offline cache",
+        "Changelog: Add LineageOS Gerrit data source",
+        "Changelog: Add GitHub commit search data source",
+        "Changelog: Add repo manifest parser",
+        "Changelog: Introduce GitHub Actions",
+        "Changelog: Setup REUSE",
+        "Changelog: Setup AOSP build",
+        "Changelog: Initial stub app",
+        "fontage: Drop the duplicate static Inter font overlay",
+        "ThemePicker: Sort font options alphabetically"
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "source": "commits",
+      "changes": [
+        "Settings: Use SUW preference adapter for pattern size picker",
+        "exfatprogs: release 1.4.5 version"
+      ]
+    },
+    {
+      "date": "2026-11-18",
+      "source": "commits",
+      "changes": [
+        "DisplayManagerService: Don't defer unknown displays' transaction",
+        "libexfat: validate boot sector size bits before shifting"
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "source": "commits",
+      "changes": [
+        "DisplayRotation: Honor config_allowAllRotations",
+        "frameworks/base: fixup! Configurable 0, 90, 180 and 270 degree rotation",
+        "common: Label ro.bootanim.set_orientation_logical_0",
+        "LineageParts: Only accept NFC profile switches from the NFC stack"
+      ]
+    }
+  ]
 }
