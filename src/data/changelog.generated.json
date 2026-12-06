@@ -1,11 +1,268 @@
 {
   "since": "2026-11-17",
-  "generatedAt": "2026-11-29T22:46:26.129Z",
+  "generatedAt": "2026-12-06T23:52:00.683Z",
   "days": [
+    {
+      "date": "2026-12-07",
+      "source": "commits",
+      "changes": [
+        "SystemUI: Add a status glow around the Dynamic Island",
+        "OverlayManager: Drop fabricated overlays whose files were wiped",
+        "SystemUI: Fix the lockscreen quick settings toggle in scene container",
+        "SystemUI: Show restart options in the power menu again",
+        "DerpLauncher: Fix preview in landscape",
+        "DerpLauncher: Skip non-running tasks in scroll scale loops",
+        "DerpFestCustomizations: Add a Dynamic Island status glow switch",
+        "DerpFestCustomizations: Give Pulse its own dashboard card [2/2]",
+        "DerpFestCustomizations: Pulse: Add more styles [2/2]",
+        "ProperSeekBarPreference: Skip discrete steps when the range does not divide",
+        "ProperSeekBarPreference: Let the expressive thumb draw outside the row",
+        "ProperSeekBarPreference: Keep the preference row from taking slider touches",
+        "overlay: Add black theme UI style",
+        "ThemePicker: Re-register the icon shape overlay after its file is wiped",
+        "themes: Add Jolly PURE_COLOR bundle",
+        "ThemePicker: Fix UI style packages for PURE_COLOR presets",
+        "iconloaderlib: Theme monochrome layers from accent-following icon packs"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "source": "commits",
+      "changes": [
+        "Settings: Fix the lockscreen quick settings toggle",
+        "Settings: Load the lock wallpaper for screen off previews",
+        "config: Allow Settings to write lineage secure settings",
+        "release: Bump Security String to 2026-12-01",
+        "WallpaperPicker2: Implement landscape layout",
+        "WallpaperPicker2: Fix when embedded in Settings two-pane",
+        "clock: Add animated outline AOD rendering for clock fonts"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "source": "commits",
+      "changes": [
+        "SystemUI: DynamicBar: Hide notification icons while the chip shows",
+        "LMOFreeform: Use dark colors for the minimized window",
+        "LMOFreeform: Hide freeform windows while recents is shown",
+        "DerpLauncher: Keep themed pack icons off the themed delegate",
+        "DerpLauncher: Report recents visibility to LMOFreeform",
+        "WindowManager/Shell: fix bubbles-user-model error",
+        "SystemUI: shade perf improvements",
+        "SystemUI: Fix per-frame blur RenderEffect recompilation causing jank",
+        "base: TextView: Keep resolved fonts across configuration changes",
+        "SystemUI: Follow shortcutsAlpha for deviceEntryBackgroundViewAlpha when LOCKSCREEN -> PRIMARY_BOUNCER",
+        "SystemUI: Make deviceEntryBackgroundView follow keyguardAlpha for LOCKSCREEN->GLANCEABLE_HUB transitions",
+        "SystemUI: Fix shade and notification blur",
+        "SystemUI: Animate blurred power menu launch",
+        "SystemUI: Fix blurred power menu launch animation",
+        "wm: Let LMOFreeform handle back on its task roots",
+        "SystemUI: Pulse: Let the navbar visualizer run on its own [1/2]",
+        "overlays: Use the PUI circle clock for the alarm icon",
+        "overlays: Use the PUI lamp for the flashlight icons",
+        "surfaceflinger: Use closest refresh rate for per fps durations",
+        "surfaceflinger: Preserve IME refresh rate votes",
+        "clock: Rebase onto the Android 17 flex clock",
+        "manifest: Add bazel kernel platform 6.1",
+        "DerpLauncher: Recolor themed icon packs when the accent changes",
+        "DerpLauncher: Fade taskbar split launches that have no split root",
+        "DerpLauncher: Fix launcher crash when opening a floating app in split",
+        "DerpLauncher: Place the folder resize frame on the folder",
+        "DerpLauncher: Add a home screen toggle for folder icon shapes",
+        "DerpLauncher: Fix folder reorder crash while dragging into a folder",
+        "DerpLauncher: Add diamond, egg, very sunny and complex clover icon shapes",
+        "LMOFreeform: Move a freeform task home on task-root back",
+        "LMOFreeform: Allow closing a window before its task listener exists",
+        "LMOFreeform: Ignore touches before the freeform display exists",
+        "LMOFreeform: Track default display changes with a display listener",
+        "LMOFreeform: Mark freeform window as trusted system overlay",
+        "LMOFreeform: Drop unused size preferences from start receiver",
+        "base: Implementing UI Styles over PURE_COLORS [1/3]",
+        "base: Allow overriding SysUI notification scrim alpha",
+        "base: implement PURE_COLOR palette [1/3]",
+        "Themes: Notifications: Expose a bool to disable dynamic colors",
+        "SystemUI: Align the hidden-volume brightness gap with both sliders"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "source": "commits",
+      "changes": [
+        "monet: Implementing UI Styles over PURE_COLORS [2/3]",
+        "monet: Implement PURE_COLOR [2/3]",
+        "themepicker: Implementing UI Styles over PURE_COLORS [3/3]",
+        "themepicker: attach custom colors to PURE_COLOR",
+        "themepicker: Import PURE_COLOR palette [3/3]",
+        "SystemUI: Pulse: Draw the navbar from the shared capture",
+        "SystemUI: Pulse: Process FFT data on the main thread",
+        "SystemUI: Pulse: Disable shared visualizer before setting capture size",
+        "SystemUI: Coalesce QS header image updates during shade motion",
+        "SystemUI: Pulse: Improve visualizer session handling",
+        "SystemUI: Pulse: Refactor navbar height calculations"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "source": "commits",
+      "changes": [
+        "frameworks/base: Avoid caching empty audio product strategies",
+        "frameworks/base: Revert \"fix audio product strategies cache preventing retry on failure\""
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "source": "commits",
+      "changes": [
+        "frameworks/base: Disallow static shared library with different declaring package name",
+        "frameworks/base: Prevent IWindow binder leakage and enforce caller UIDs",
+        "frameworks/base: Ensure stale successful face auth cannot bypass SLD",
+        "RollbackManager: clamp rollbackLifetimeMillis to max 365 days",
+        "frameworks/base: Fix RollbackPackageHealthObserver tests for strict fallback gating",
+        "frameworks/base: Fix RollbackManager vulnerability letting INSTALL_PACKAGES holders commit Mainline rollbacks",
+        "MPEG4Extractor: Fix sample size boundary check in fragmentedRead",
+        "frameworks/av: Fix OOB read in C2SoftApvDec due to mismatched frame dimensions",
+        "manifest: Forks for 2026-12 ASB",
+        "frameworks/base: fix audio product strategies cache preventing retry on failure"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "source": "commits",
+      "changes": [
+        "frameworks/base: Automatic translation import"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "source": "commits",
+      "changes": [
+        "manifest: Track vendor/st/opensource/keymaster",
+        "manifest: Fork system/zygote",
+        "SystemUI: Pulse: Raise the navbar visualizer above the gesture handle",
+        "SystemUI: Pulse: Leave the mix when lockscreen capture stays silent",
+        "SystemUI: Pulse: Add more styles [1/2]",
+        "SystemUI: Add pulse visualizer on navbar [1/2]",
+        "SystemUI: Drop the brightness margin when the volume slider is hidden",
+        "SystemUI: Draw the island equalizer as centered frequency bars",
+        "SystemUI: Detect Bengali, Tamil, Telugu, and Gurmukhi lyric text",
+        "SystemUI: Do not follow redirects from online lyric translation",
+        "SystemUI: Drop producer and lyrics-by credit lines",
+        "SystemUI: Accept spaced and capitalized LRC offset tags",
+        "SystemUI: Advance island lyrics at the session playback speed",
+        "SystemUI: Keep synthesized lyric sweeps from stretching across pauses",
+        "SystemUI: Show lyrics while translation is still running",
+        "SystemUI: Keep real words when cleaning lyric search titles",
+        "SystemUI: Look up LRCLIB lyrics by track signature before searching",
+        "frameworks/base: Fix crash when moving floating app to split screen",
+        "frameworks/base: fixup! wm: Open the keyboard for freeform text fields"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "source": "commits",
+      "changes": [
+        "LMOFreeform: Keep the freeform surface until the display is released",
+        "LMOFreeform: Destroy the virtual display before releasing its surface",
+        "frameworks/base: fixup! frameworks: Add support for advanced restart options",
+        "DerpFestCustomizations: Add a navbar pulse toggle",
+        "DerpFestCustomizations: Add a live preview to Pulse",
+        "DerpFestCustomizations: Show Quick Settings tile and slider styles in a picker",
+        "DerpFestCustomizations: Give screen off animations their own page"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "source": "commits",
+      "changes": [
+        "backuptool: Fix a typo",
+        "DerpFestCustomizations: Add Blackhole screen off animation [2/2]",
+        "DerpFestCustomizations: Add Iris, Desaturate and Shutter screen off animations",
+        "frameworks/base: Fix ConcurrentModificationException in FreeformTaskTransitionHandler",
+        "DisplayRefreshRateHelper: Use the panel's modes as the default min and peak refresh rates",
+        "DisplayRefreshRateHelper: Fall back to the lowest refresh rate when the saved minimum is unsupported",
+        "services: Add Blackhole screen off animation [1/2]",
+        "services: Add Iris, Desaturate and Shutter screen off animations",
+        "services: Fix custom screen off animations for A17",
+        "DisplayPowerController: Fade in when the CRT screen-off animation is selected",
+        "frameworks/base: Revert \"Fix crash with protected content with ElectronBeam/Scale screen-off animation\"",
+        "SystemUI: Don't let an open shade steal brightness swipes",
+        "SystemUI: Finish region screenshot requests and reset the shelf",
+        "SystemUI: Finish doze when a biometric unlock ends a pulse",
+        "SystemUI: Open language settings from the locale tile long press",
+        "NumberPicker: Require a half-row drag before the value changes",
+        "DisplayModeDirector: Keep flicker refresh-rate votes while the display is off",
+        "SystemUI: Let the status bar draw the island outside its bounds",
+        "SystemUI: Guard dynamic bar overlay add and remove",
+        "SystemUI: Bound dynamic bar notification state",
+        "SystemUI: Stop the island visualizer while the chip is faded out",
+        "SystemUI: Ignore drawable-only dynamic bar media updates",
+        "SystemUI: Don't restart the keyguard waveform on every tick",
+        "SystemUI: Reapply dynamic bar notification remote views",
+        "wm: Open the keyboard for freeform text fields"
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "source": "commits",
+      "changes": [
+        "SystemUI: Match the volume slider icon to the brightness slider"
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "source": "commits",
+      "changes": [
+        "config: Don't optimize system_server's Java on car"
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "source": "commits",
+      "changes": [
+        "fonts: Keep the installed custom font over updated font families",
+        "lineage: products: Default Cuttlefish TV to English (US)",
+        "lineage: products: Keep Cuttlefish's ATV client id on its TV",
+        "lineage: products: Point Cuttlefish TV at its 64-bit-only product",
+        "frameworks/base: Don't let a collapsed notification shade keep controlling system bars"
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "source": "commits",
+      "changes": [
+        "frameworks/base: Reload brightness setting when display device changes",
+        "bootanimation: honor WM layer-stack-space override",
+        "DrmHalHidl: Implement requiresSecureDecoder fallback for HIDL < 1.4",
+        "MediaCodecBuffer: Allow setRange on null-backed buffers",
+        "SystemUI: Respect QS gradient settings in the new tile and slider styles",
+        "SystemUI: Keep all QS pages composed",
+        "SystemUI: fix lockscreen clock transition animation",
+        "SystemUI: fix blur transition of affordance icons",
+        "SystemUI: Survive tile components that no longer resolve",
+        "SystemUI: Fix android live chips overlapping with statusbar clock",
+        "SystemUI: Don't snap seeked shared elements in transitions without user input",
+        "SystemUI: Clear device entry icon blur on unlock and shade expansion",
+        "SystemUI: Don't crash on backspace with an empty PIN",
+        "SystemUI: Don't crash when swiping to expand a non-expandable notification",
+        "SystemUI: don't crash when the transition leash is released before cleanup",
+        "SystemUI: show the SIM PIN bouncer once the locked SIM's subscription loads",
+        "SystemUI: fix lockscreen clock flicker on wake",
+        "SystemUI: Optimize statusbar logo and follow user switches",
+        "SystemUI: Fix statusbar logo visibility alongside DynamicBar",
+        "ThemePicker: Move font picker to a full screen preview page",
+        "WallpaperPicker2: Apply preview corner radius on first layout",
+        "WallpaperPicker2: Stop preview labels jittering while the header resizes",
+        "SystemUI: Add more Quick settings slider styles [1/2]",
+        "DerpFestCustomizations: Add more Quick settings slider styles [2/2]"
+      ]
+    },
     {
       "date": "2026-11-23",
       "source": "commits",
       "changes": [
+        "SystemUI: Add more Quick settings tile styles [1/2]",
+        "overlay: Use the DerpFest owl for the default user icon",
+        "DerpFestCustomizations: Add more Quick settings tile styles [2/2]",
         "recovery: Increase required memory for installer when caching sideload",
         "overlay: Increase config_minNumVisibleRecentTasks to 30",
         "fontage: Drop Roundheads and ScrapItUp clock fonts",
@@ -21,7 +278,8 @@
         "fontage: List every Inter weight step",
         "SystemUI: Keep the shade and volume surfaces black with pitch black",
         "SystemUI: Bring back quick pulldown with the scene container",
-        "external/exfatprogs: libexfat, mkfs: Fix android build"
+        "external/exfatprogs: libexfat, mkfs: Fix android build",
+        "DerpLauncher: Center resized folder labels and follow the finger"
       ]
     },
     {
@@ -42,6 +300,7 @@
         "DerpSummarizer: Retry assistant activation until it sticks",
         "DerpSummarizer: Pin the model catalog in the apk",
         "DerpSummarizer: Default to Qwen2.5 0.5B",
+        "DerpLauncher: Implement resizable workspace folders",
         "libperfmgr: sepolicy: Drop pixelstats service rule",
         "Updater: Update translations",
         "Updater: Fix malformed ga-IE date strings",
