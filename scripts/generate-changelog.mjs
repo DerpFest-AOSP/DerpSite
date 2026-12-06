@@ -70,7 +70,11 @@ function projectsFromManifest(xml) {
   return projects
 }
 
-async function github(url) {
+function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms))
+}
+
+async function github(url, attempt = 0) {
   const response = await fetch(url, {
     headers: {
       Accept: 'application/vnd.github+json',
@@ -78,19 +82,29 @@ async function github(url) {
       ...(token ? { Authorization: `Bearer ${token}` } : {}),
     },
   })
-  const remaining = response.headers.get('x-ratelimit-remaining')
   if (response.status === 404) return []
+  if ([403, 429, 500, 502, 503, 504].includes(response.status) && attempt < 6) {
+    const retryAfter = Number(response.headers.get('retry-after'))
+    const wait = Number.isFinite(retryAfter) && retryAfter > 0
+      ? Math.min(retryAfter, 90) * 1000
+      : Math.min(2000 * 2 ** attempt, 60000)
+    console.log(`GitHub returned ${response.status}, retrying in ${Math.round(wait / 1000)}s`)
+    await sleep(wait)
+    return github(url, attempt + 1)
+  }
   if (!response.ok) {
     const body = await response.text()
     throw new Error(`${response.status} ${url}\n${body.slice(0, 300)}`)
   }
-  if (remaining !== null && Number(remaining) < 5) {
-    throw new Error('GitHub rate limit is nearly exhausted. Set GITHUB_TOKEN and run again.')
-  }
   const data = await response.json()
-  const link = response.headers.get('link') || ''
-  const next = link.match(/<([^>]+)>;\s*rel="next"/)?.[1]
-  return next ? data.concat(await github(next)) : data
+  if (!Array.isArray(data)) {
+    const message = data?.message || JSON.stringify(data)
+    throw new Error(`Unexpected response from ${url}: ${String(message).slice(0, 300)}`)
+  }
+  const next = (response.headers.get('link') || '').match(/<([^>]+)>;\s*rel="next"/)?.[1]
+  if (!next) return data
+  await sleep(300)
+  return data.concat(await github(next))
 }
 
 function isMerge(commit) {
@@ -145,6 +159,7 @@ async function main() {
       `?sha=${encodeURIComponent(project.branch)}` +
       `&since=${encodeURIComponent(since.toISOString())}${untilQuery}&per_page=100`
     const commits = await github(url)
+    await sleep(250)
     let kept = 0
     for (const commit of commits) {
       if (!commit?.commit || isMerge(commit)) continue
@@ -172,6 +187,12 @@ async function main() {
         .filter((line) => (seen.has(line) ? false : seen.add(line)))
       return { date, source: 'commits', changes }
     })
+
+  const previous = fs.existsSync(OUT_PATH) ? JSON.parse(fs.readFileSync(OUT_PATH, 'utf8')) : {}
+  if (JSON.stringify(previous.days || []) === JSON.stringify(days)) {
+    console.log('No changelog changes.')
+    return
+  }
 
   fs.writeFileSync(
     OUT_PATH,
