@@ -2,6 +2,7 @@ import { Link, Navigate, useParams } from 'react-router-dom'
 import { formatPostDate, getPostBySlug } from '../data/blog'
 
 const postBodies = {
+  '2026-12-07-december': DecemberBody,
   '2026-11-09-november': NovemberBody,
   '2026-10-18-october': OctoberBody,
   '2026-09-19-mid-september': MidSeptemberBody,
@@ -68,6 +69,168 @@ const BlogPost = () => {
 
         {Body ? <Body /> : null}
       </article>
+    </div>
+  )
+}
+
+function DecemberBody() {
+  return (
+    <div className="blog-prose text-gray-300 leading-relaxed text-lg space-y-6">
+      <p>
+        The December source update is in the tree. December security patches, a Pulse visualizer that finally belongs on Android 17, a glow around the dynamic island, resizable home-screen folders, and a Changelog app for following what actually landed.
+      </p>
+      <p>
+        This post is the highlights. The day-by-day list is on the <Link to="/changelog">Changelog</Link>.
+      </p>
+
+      <h2>December security patches</h2>
+      <p>
+        This tree carries the December 2026 security patches. The security patch level is 2026-12-01, and About phone shows it. The same header now has a What&apos;s new button, which opens the Changelog app straight from there.
+      </p>
+
+      <div className="flex justify-center py-2">
+        <PhoneShot
+          src="/img/5238200728080297644.jpg"
+          alt="DerpFest About phone page with the logo over the wallpaper, a What's new button, and the December 1 2026 security patch"
+          caption="About phone. December 1, 2026 security patch, and What's new opens the Changelog app."
+          wide
+        />
+      </div>
+
+      <h2>Pulse, rebuilt for Android 17</h2>
+      <p>
+        The navbar visualizer is the one people notice. On Android 16 it shared a session with the rest of Pulse and fought the smaller Android 17 navbar. It now runs on its own capture, draws from that shared data, and keeps its own height. Lockscreen, ambient display, and the navbar can each be turned on.
+      </p>
+      <p>
+        There are new visualizer styles. The page in the shot is the dot grid, colored with the accent. The preview along the top of the settings page is based on work from{' '}
+        <a href="https://github.com/ResurrectedRemixOS" target="_blank" rel="noopener noreferrer">
+          ResurrectedRemixOS
+        </a>
+        , so you can see the style before you leave the page.
+      </p>
+
+      <div className="flex justify-center py-2">
+        <PhoneShot
+          src="/img/5235948928266611628.jpg"
+          alt="DerpFest Pulse settings with a live dot-grid preview, navbar visualizer enabled, and accent color selected"
+          caption="Pulse. The navbar visualizer is on, the style is the dot grid, and the preview runs at the top of the page."
+          wide
+        />
+      </div>
+
+      <p>
+        The screen-off style page got the same kind of preview. It shows the current style on the lock wallpaper, so you can tell what you picked without turning the screen off.
+      </p>
+
+      <div className="flex justify-center py-2">
+        <PhoneShot
+          src="/img/5238045387703132397.jpg"
+          alt="DerpFest screen-off style setting with a preview of the current style on the lock wallpaper"
+          caption="Screen-off style. The current choice is previewed on the lock wallpaper."
+          wide
+        />
+      </div>
+
+      <h2>A Changelog app</h2>
+      <p>
+        Source changes are easier to follow on the phone now. The Changelog app reads the repositories your build tracks, including DerpFest, LineageOS, and device trees. Open it from About phone, or from Recent changes in the updater.
+      </p>
+      <p>
+        Since your build starts at the date of the build you are running. Last 30 days is the wider view. Translations and merge commits can be hidden, which is the difference between a useful list and a wall of imports. If nothing has landed since your build, the app says so.
+      </p>
+
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 py-2">
+        <PhoneShot
+          src="/img/5190755057585036476.jpg"
+          alt="DerpFest Changelog app listing recent source commits from the last 30 days"
+          caption="Last 30 days. Repository, subject, and who committed it."
+        />
+        <PhoneShot
+          src="/img/5190755057585036474.jpg"
+          alt="DerpFest Changelog filters for time range, DerpFest, LineageOS, and device sources, plus translations and merge commits"
+          caption="Filters. Time range, source, translations, and merge commits."
+        />
+      </div>
+
+      <div className="flex justify-center py-2">
+        <PhoneShot
+          src="/img/5190755057585036577.jpg"
+          alt="DerpFest Changelog app saying the device is up to date since the November 21 build"
+          caption="Nothing since your build. Pull down to check again."
+          wide
+        />
+      </div>
+
+      <h2>A glow on the island</h2>
+      <p>
+        The dynamic island picks up a status glow around the chip. It is ported from{' '}
+        <a href="https://github.com/Project-PenguinOS" target="_blank" rel="noopener noreferrer">
+          PenguinOS
+        </a>
+        , and the switch lives in DerpFestCustomizations.
+      </p>
+
+      <h2>Folders you can resize</h2>
+      <p>
+        Home-screen folders can be resized. The feature comes from{' '}
+        <a href="https://github.com/AxionOS" target="_blank" rel="noopener noreferrer">
+          AxionOS
+        </a>{' '}
+        and{' '}
+        <a href="https://github.com/Lunaris-AOSP" target="_blank" rel="noopener noreferrer">
+          LunarisAOSP
+        </a>
+        . We changed how the resize frame sits on the folder, and fixed the crash when you reorder icons while dragging into one. Folder icon shapes gained diamond, egg, very sunny, and complex clover, with a toggle for them on the home screen.
+      </p>
+
+      <h2>Also since November</h2>
+      <ul className="list-disc pl-6 space-y-2 marker:text-[#1de099]">
+        <li>
+          <strong className="text-white">On-device notification summaries</strong>, optional, through DerpSummarizer. The model is Qwen2.5 0.5B, and Settings links it from Notification summaries.
+        </li>
+        <li>
+          <strong className="text-white">Pitch black</strong> keeps the shade and volume surfaces black when blur is off, and quick pulldown is back with the scene container.
+        </li>
+        <li>
+          <strong className="text-white">Pure color</strong> is a new option in the theme picker, from{' '}
+          <a href="https://github.com/BootleggersROM" target="_blank" rel="noopener noreferrer">
+            Bootleggers ROM
+          </a>
+          . Pick a color and the theme tints to it, with UI styles on top.
+        </li>
+        <li>
+          Dual-shade Quick Settings can show album art behind the media player. The dynamic island blooms media art with a soft edge, and the lyrics card no longer flashes when the track changes.
+        </li>
+        <li>
+          The internet speed indicator has its own status bar page. Hide below keeps it off until the combined speed, in KB/s, passes the value you set. Zero shows it whenever a network is connected.
+        </li>
+      </ul>
+      <p>
+        That is not the whole month. The <Link to="/changelog">Changelog</Link> has every line since the November post.
+      </p>
+
+      <div className="bg-gradient-to-r from-white/5 to-white/10 backdrop-blur-sm border border-white/10 rounded-2xl shadow-xl p-6 md:p-8 mt-10">
+        <h2 className="!mt-0">Get the source</h2>
+        <p>
+          Initialize against the Android 17 branch of the official manifest:
+        </p>
+        <div className="bg-black/50 backdrop-blur-sm border border-white/10 rounded-xl p-4 overflow-x-auto">
+          <pre className="text-sm text-gray-300 font-mono whitespace-pre-wrap break-all">
+            <code>
+{`repo init -u https://github.com/DerpFest-AOSP/android_manifest.git -b 17 --git-lfs
+repo sync`}
+            </code>
+          </pre>
+        </div>
+        <p className="mb-0">
+          From there it is the usual <code className="text-[#1de099]">. build/envsetup.sh</code>, lunch, and{' '}
+          <code className="text-[#1de099]">m derp</code>. Full notes are on the <Link to="/build">Build</Link> page, and trees live under{' '}
+          <a href="https://github.com/DerpFest-AOSP" target="_blank" rel="noopener noreferrer">
+            DerpFest-AOSP
+          </a>
+          .
+        </p>
+      </div>
     </div>
   )
 }

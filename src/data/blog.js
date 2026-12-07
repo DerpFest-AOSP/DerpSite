@@ -7,6 +7,28 @@ const ALEXANDER = {
 
 export const blogPosts = [
   {
+    slug: '2026-12-07-december',
+    title: 'December source update',
+    excerpt:
+      'December 2026 security patches, a rebuilt Pulse visualizer with new styles and a live preview, a glow around the dynamic island, resizable home-screen folders, and a Changelog app for following source changes.',
+    date: '2026-12-07',
+    readMinutes: 8,
+    cover: '/img/5235948928266611628.jpg',
+    coverAlt: 'DerpFest Pulse settings with a live dot-grid visualizer and the navbar target turned on',
+    coverPair: [
+      {
+        src: '/img/5235948928266611628.jpg',
+        alt: 'DerpFest Pulse settings with a live dot-grid visualizer and the navbar target turned on',
+      },
+      {
+        src: '/img/5238200728080297644.jpg',
+        alt: 'DerpFest About phone page showing the December 2026 security patch and a What\'s new button',
+      },
+    ],
+    tags: ['Android 17', 'Pulse', 'Changelog'],
+    author: ALEXANDER,
+  },
+  {
     slug: '2026-11-09-november',
     title: 'November source update',
     excerpt:
