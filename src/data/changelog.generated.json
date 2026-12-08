@@ -1,7 +1,30 @@
 {
   "since": "2026-11-17",
-  "generatedAt": "2026-12-07T04:17:02.689Z",
+  "generatedAt": "2026-12-08T08:12:54.948Z",
   "days": [
+    {
+      "date": "2026-12-07",
+      "source": "commits",
+      "changes": [
+        "SystemUI: Add a status glow around the Dynamic Island",
+        "OverlayManager: Drop fabricated overlays whose files were wiped",
+        "SystemUI: Fix the lockscreen quick settings toggle in scene container",
+        "SystemUI: Show restart options in the power menu again",
+        "DerpLauncher: Fix preview in landscape",
+        "DerpLauncher: Skip non-running tasks in scroll scale loops",
+        "DerpFestCustomizations: Add a Dynamic Island status glow switch",
+        "DerpFestCustomizations: Give Pulse its own dashboard card [2/2]",
+        "DerpFestCustomizations: Pulse: Add more styles [2/2]",
+        "ProperSeekBarPreference: Skip discrete steps when the range does not divide",
+        "ProperSeekBarPreference: Let the expressive thumb draw outside the row",
+        "ProperSeekBarPreference: Keep the preference row from taking slider touches",
+        "overlay: Add black theme UI style",
+        "ThemePicker: Re-register the icon shape overlay after its file is wiped",
+        "themes: Add Jolly PURE_COLOR bundle",
+        "ThemePicker: Fix UI style packages for PURE_COLOR presets",
+        "iconloaderlib: Theme monochrome layers from accent-following icon packs"
+      ]
+    },
     {
       "date": "2026-12-06",
       "source": "commits",
