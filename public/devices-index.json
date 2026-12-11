@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:27:14.639Z",
+  "generated_at": "2026-12-11T05:21:18.675Z",
   "primary_repo": "DerpFest-AOSP/Updater-Stuff@master",
   "detected_repos": [
     {
@@ -3224,13 +3224,13 @@
       "displayName": "Xiaomi Mi 9T",
       "maintainer": "Adrian (adi20_01)",
       "latest": {
-        "filename": "DerpFest-v17-20261117-davinci-Official-Stable.zip",
-        "id": "a18233ce81b25a3fd45425625d5e7ac66e340e0efe3238abf5e8e2374c57e0b5",
+        "filename": "DerpFest-v17-20261210-davinci-Official-Stable.zip",
+        "id": "dff913c26109064827d1b1f3d482d34e8ec9ee5b3185968fbb205b79685651eb",
         "romtype": "Official",
-        "size": 3154765778,
-        "url": "https://sourceforge.net/projects/derpfest/files/davinci/DerpFest-v17-20261117-davinci-Official-Stable.zip/download",
+        "size": 3149742164,
+        "url": "https://sourceforge.net/projects/derpfest/files/davinci/DerpFest-v17-20261210-davinci-Official-Stable.zip/download",
         "version": "v17",
-        "datetime": 1794937441
+        "datetime": 1796909930
       },
       "changelog_raw_url": "https://raw.githubusercontent.com/DerpFest-AOSP/Updater-Stuff/master/changelog_davinci.txt",
       "sources": [
