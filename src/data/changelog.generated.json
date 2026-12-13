@@ -1,11 +1,185 @@
 {
   "since": "2026-11-17",
-  "generatedAt": "2026-12-08T08:12:54.948Z",
+  "generatedAt": "2026-12-13T23:58:20.260Z",
   "days": [
+    {
+      "date": "2026-12-14",
+      "source": "commits",
+      "changes": [
+        "ThemePicker: Fix menu key crash on the customization theme",
+        "ThemePicker: Keep the color preview loop on one flow",
+        "ThemePicker: Announce customization options as buttons",
+        "WallpaperPicker2: Fix Back button visibility after window resizing on main homepage",
+        "WallpaperPicker2: Fix next button cut when large font size",
+        "WallpaperPicker2: Move live wallpaper binder work off the main thread",
+        "DerpLauncher: Settle overview blur and scrim together on release",
+        "DerpLauncher: Scale overview settle duration to the remaining scroll",
+        "DerpLauncher: Stop overview scroll scale from disabling TaskView scaling",
+        "DerpLauncher: Reveal picked wallpapers from the long-press menu",
+        "DerpFestCustomizations: Add 9 more screen off animations"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "source": "commits",
+      "changes": [
+        "sepolicy: Allow the updater to publish its status to SystemUpdateManager",
+        "obscura_hide: Preserve canonical proc paths for substituted files",
+        "obscura_hide: Keep substituting files opened with O_NOFOLLOW",
+        "obscura_hide: Mask blocked paths and null-name reads consistently",
+        "obscura_hide: Harden custom ROM hiding and improve filesystem handling",
+        "bionic: obscura_hide: Hide PIF and spoof residue properties from apps",
+        "bionic: ifaddrs: don't require inet sockets for name/flag resolution",
+        "obscura_hide: Spoof st_dev for partition roots on fstat/statx",
+        "obscura_hide: Fix detection leak in substituted fds",
+        "obscura_hide: Only hide ROM-named overlays from listings",
+        "obscura_hide: Do not spoof /data/local/tmp",
+        "obscura_hide: Hide ROM-named RRO overlays from apps",
+        "bionic: Improve Obscura Hide",
+        "SystemUI: Allow shade on unmirrored displays when mirroring is on",
+        "remove_packages: Disable ELF check for DerpFestRemovePackages",
+        "core: Support breath LED mode",
+        "SystemUI: Fit compact QS tiles to dense grids",
+        "Settings: Fix intermittent failure to reset battery usage at 100% charge [2/2]",
+        "base: Fix intermittent failure to reset battery stats at 100% charge [1/2]",
+        "base: RichTapVibrationEffect: Gate checkIfRichTapSupport on config_usesRichtapVibration",
+        "SystemUI: Fix stuck QS tile ripple after long click",
+        "SystemUI: media: Use Dispatchers.Default for initial artwork load to fix QS add lag",
+        "SystemUI: media: Move artwork processing to background and defer seekbar text formatting",
+        "SystemUI: Skip layout of hidden media long-press controls",
+        "SystemUI: Reduce media artwork work during QS gestures",
+        "SystemUI: Avoid rebuilding the QS media carousel on playback ticks"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "source": "commits",
+      "changes": [
+        "servicemanager: Filter custom ROM services for non-platform apps",
+        "Settings: Update SoftAP client limit seekbar to M3 slider",
+        "SystemUI: Fade Compose QS with the shade on phones",
+        "core: Keep a high frame rate for animations that follow a fling",
+        "services: Add 9 more screen off animations",
+        "WallpaperPicker2: Fix crash on menu key press in Wallpaper & Style",
+        "WallpaperPicker2: Fix TalkBack activation hint for wallpaper items in grid",
+        "WallpaperPicker2: Fix option item accessibility announcement order",
+        "WallpaperPicker2: Fix TalkBack header announcement for Collections",
+        "WallpaperPicker2: Fix heading announcement for \"Apply Wallpaper?\" title",
+        "WallpaperPicker2: Fix white text in the bottom sheet",
+        "WallpaperPicker2: Fix wallpaper info showing \"null\" in preview",
+        "WallpaperPicker2: Fix NPE in WallpaperPreviewActivity fullscreen request",
+        "WallpaperPicker2: Fix crash in AppbarFragment",
+        "WallpaperPicker2: Fix Infinite Recomposition",
+        "WallpaperPicker2: Fix janks when transitioning back",
+        "ThemePicker: Make Picker toolbar title marquee to avoid string being truncated",
+        "ThemePicker: Announce clock face options as buttons",
+        "ThemePicker: [ThemePicker] Set toolbar title as heading",
+        "ThemePicker: Fall back to context.display in ClockConstraintLayoutHostView",
+        "ThemePicker: Fix talkback for freeform color picker",
+        "ThemePicker: Finetune preview animation looping logic",
+        "ThemePicker: Change workspace update frequency",
+        "ThemePicker: Remove librenderscript-toolkit dependency.",
+        "SystemUI: Open the volume panel from the sound tile long press",
+        "frameworks/base: Fix caller identity in window private flag checks",
+        "usagestats: fix quadratic removal of usage events",
+        "ShortcutService: measure all fields when FLAG_KEY_FIELDS_ONLY is set",
+        "ShortcutService: save string extras longer than 65,535 bytes",
+        "frameworks/base: Show the keyguard again when a swipe to unlock is cancelled early",
+        "frameworks/base: preserve external service metadata during application info updates",
+        "am: Skip zram writeback for processes gone since their compaction",
+        "frameworks/base: fix restored file mtime being set in seconds instead of milliseconds",
+        "SystemUI: Skip stale showKeyguard requests from GONE",
+        "TimeZoneDetector: Resolve KeyguardManager when evaluating changes",
+        "SystemUI: fix NPE in RemoteSelectionToolbar on cached reshow",
+        "LocaleConfig: Skip locale config lookup when resources are foreign",
+        "voiceinteraction: fix assistant gesture reset without gms/overlays",
+        "SystemUI: QSTileImpl: guard against null long click Intent",
+        "GeocodeProviderBase: fix RemoteException handling in SingleUseCallback",
+        "frameworks/base: fix NFC tile state for secondary users",
+        "SystemUI: screenrecorder: handle missing video editor app",
+        "SystemUI: Fix max PIN length check in CredentialPinView",
+        "services: Avoid eager SensorManager init in device state provider",
+        "services: Keep launcher and recents out of bubble mode",
+        "SmsManager: handle SecurityException in getSmsOtpAppOpPackages",
+        "frameworks/base: add workaround for UsageStatsDatabase OOM system_server crash",
+        "frameworks/base: add workaround for WindowContext.finalize() system_server crash",
+        "SettingsLib: fix RestrictedPreference not updating properly",
+        "frameworks/base: fix upstream RecoverySystem.verifyPackage vulnerability",
+        "frameworks/base: Fix crash when long pressing navbar home",
+        "frameworks/base: fix feature check in DPMS.getPasswordMinimumMetricsUnchecked()",
+        "frameworks/base: fix ANR details link not working in profiles and in secondary users",
+        "DropBoxManager: fix TreeSet API contract violations",
+        "core: pif: Keep the numeric release when the fingerprint says CANARY",
+        "SystemUI: Pulse: Stop bass haptics capture when media isn't playing",
+        "SystemUI: Cache QS header image in a hardware layer",
+        "services: Fix Blackhole screen-off animation",
+        "DerpLauncher: Fix crashes when switching folders too fast",
+        "DerpLauncher: Accept null projections in search indexables provider",
+        "DerpLauncher: Support scrolling pages with L1/R1",
+        "DerpLauncher: Smooth recents layout style curves",
+        "OverlayManager: Drop missing fabricated overlays before re-registering",
+        "manifest: Switch to our forks for timezone updates",
+        "system/sepolicy: Remove pointless neverallow assertion",
+        "system/sepolicy: Allow platform apps to read bluetooth_lea_prop",
+        "system/sepolicy: Remove TestIsolatedAttributeConsistency.",
+        "system/sepolicy: Remove TestIsolatedComputeAllowedPropertySubset"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "source": "commits",
+      "changes": [
+        "Settings: fix(A11ySuW): Unintended sync between Display and Font size sliders",
+        "Settings: feat(A11ySuW): Commit font size selection on SliderItem interaction",
+        "Settings: chore(A11ySuW): Refactor FontSize touch flow into standalone",
+        "Settings: feat(A11ySuW): Commit display size selection on SliderItem interaction",
+        "Settings: chore(A11ySuW): Refactor DisplaySize touch flow into standalone",
+        "SystemUI: Let the accessory popup act on the pairing",
+        "SystemUI: Show a popup for Lineage accessories",
+        "accessories: Add keyboard and stylus tiles",
+        "accessories: Request Bluetooth when enabling a pen",
+        "LineageParts: Initial accessories support",
+        "lineage-sdk: Implement Lineage accessories service",
+        "lineage-sdk: Include all AIDL source files",
+        "sepolicy: common: Add rules for Lineage accessories AIDL and service"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "source": "commits",
+      "changes": [
+        "sdk: Kill Trust onboarding screen",
+        "LineageParts: Kill Trust onboarding screen",
+        "common: private: Allow mediashell_app to read /proc/version"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "source": "commits",
+      "changes": [
+        "ActivityStarter: Don't use remote transitions across displays",
+        "accessories: support: Add uevent listener",
+        "accessories: Add mock implementation",
+        "accessories: Add a support library",
+        "interfaces: Introduce accessories interface"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "source": "commits",
+      "changes": [
+        "config: Copy Lineage accessories permissions"
+      ]
+    },
     {
       "date": "2026-12-07",
       "source": "commits",
       "changes": [
+        "manifest: Fork ImsStack",
+        "release: Bump Security String to 2026-12-01",
+        "Settings: Add accessories part",
+        "a2dp: Cap AAC offload bit rate to the peer MTU",
+        "Keyguard: Accept PIN digits from keyboard layout character map",
         "SystemUI: Add a status glow around the Dynamic Island",
         "OverlayManager: Drop fabricated overlays whose files were wiped",
         "SystemUI: Fix the lockscreen quick settings toggle in scene container",
@@ -29,6 +203,11 @@
       "date": "2026-12-06",
       "source": "commits",
       "changes": [
+        "frameworks/av: For HIDL HAL, all supported device should be routable.",
+        "frameworks/av: Revert \"audiopolicy: Preserve HIDL routability for dynamic devices\"",
+        "system/sepolicy: Revert \"sepolicy: Fixing compilation error with isolated_compute type.\"",
+        "system/sepolicy: Revert \"Allow system_ui_app to access le audio dynamic switcher mode system property\"",
+        "system/sepolicy: Revert \"Rename bluetooth_lea_mode_prop to bluetooth_lea_prop\"",
         "Settings: Fix the lockscreen quick settings toggle",
         "Settings: Load the lock wallpaper for screen off previews",
         "config: Allow Settings to write lineage secure settings",
@@ -106,7 +285,8 @@
       "source": "commits",
       "changes": [
         "frameworks/base: Avoid caching empty audio product strategies",
-        "frameworks/base: Revert \"fix audio product strategies cache preventing retry on failure\""
+        "frameworks/base: Revert \"fix audio product strategies cache preventing retry on failure\"",
+        "atv: system_ext: Dontaudit Netflix relabeling its app data"
       ]
     },
     {
@@ -122,6 +302,7 @@
         "MPEG4Extractor: Fix sample size boundary check in fragmentedRead",
         "frameworks/av: Fix OOB read in C2SoftApvDec due to mismatched frame dimensions",
         "manifest: Forks for 2026-12 ASB",
+        "lineage: Complete emulator source.properties",
         "frameworks/base: fix audio product strategies cache preventing retry on failure"
       ]
     },
@@ -129,6 +310,9 @@
       "date": "2026-12-01",
       "source": "commits",
       "changes": [
+        "Settings: Automatic translation import",
+        "DerpFestParts: Automatic translation import",
+        "lineage-sdk: Automatic translation import",
         "frameworks/base: Automatic translation import"
       ]
     },
@@ -137,9 +321,14 @@
       "source": "commits",
       "changes": [
         "manifest: Track vendor/st/opensource/keymaster",
+        "sdk: ConnectionSettings: Only enable data on default subscription",
+        "LineageParts: atv: Allow remapping shortcut keys",
+        "sdk: Add Android TV shortcut key actions",
         "manifest: Fork system/zygote",
         "SystemUI: Pulse: Raise the navbar visualizer above the gesture handle",
         "SystemUI: Pulse: Leave the mix when lockscreen capture stays silent",
+        "LineageSettingsProvider: Notify key URI on delete",
+        "release: Enable enable_recents_window_blur",
         "SystemUI: Pulse: Add more styles [1/2]",
         "SystemUI: Add pulse visualizer on navbar [1/2]",
         "SystemUI: Drop the brightness margin when the volume slider is hidden",
@@ -161,6 +350,7 @@
       "date": "2026-11-29",
       "source": "commits",
       "changes": [
+        "kernel: Evaluate dtbo find at recipe run time",
         "LMOFreeform: Keep the freeform surface until the display is released",
         "LMOFreeform: Destroy the virtual display before releasing its surface",
         "frameworks/base: fixup! frameworks: Add support for advanced restart options",
@@ -175,6 +365,7 @@
       "source": "commits",
       "changes": [
         "backuptool: Fix a typo",
+        "light: Add tm2-touchkey to the list of button LED devices",
         "DerpFestCustomizations: Add Blackhole screen off animation [2/2]",
         "DerpFestCustomizations: Add Iris, Desaturate and Shutter screen off animations",
         "frameworks/base: Fix ConcurrentModificationException in FreeformTaskTransitionHandler",
@@ -221,6 +412,7 @@
       "source": "commits",
       "changes": [
         "fonts: Keep the installed custom font over updated font families",
+        "atv: system_ext: Extend Netflix dontaudit's",
         "lineage: products: Default Cuttlefish TV to English (US)",
         "lineage: products: Keep Cuttlefish's ATV client id on its TV",
         "lineage: products: Point Cuttlefish TV at its 64-bit-only product",
@@ -232,6 +424,7 @@
       "source": "commits",
       "changes": [
         "frameworks/base: Reload brightness setting when display device changes",
+        "Settings: Show screen resolution preference when more than 2 resolutions are available",
         "bootanimation: honor WM layer-stack-space override",
         "DrmHalHidl: Implement requiresSecureDecoder fallback for HIDL < 1.4",
         "MediaCodecBuffer: Allow setRange on null-backed buffers",
