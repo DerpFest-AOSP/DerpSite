@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T03:19:27.119Z",
+  "generated_at": "2026-12-15T09:31:50.017Z",
   "primary_repo": "DerpFest-AOSP/Updater-Stuff@master",
   "detected_repos": [
     {
@@ -1131,13 +1131,13 @@
       "displayName": "Nothing Phone (2a)",
       "maintainer": "EdwardWu (@bluehomewu)",
       "latest": {
-        "filename": "DerpFest-v17-20261016-Pacman-Official-Stable.zip",
-        "id": "fa511e15bd138a843790d508987f0d576398a71eb5b09cb8d93942f71a338517",
+        "filename": "DerpFest-v17-20261214-Pacman-Official-Stable.zip",
+        "id": "41dba97eb8173fdf75d54b48e99578ce8af53d14071405b67def8515269230cb",
         "romtype": "Official",
-        "size": 3124023420,
-        "url": "https://sourceforge.net/projects/derpfest/files/Pacman/DerpFest-v17-20261016-Pacman-Official-Stable.zip/download",
+        "size": 3193923986,
+        "url": "https://sourceforge.net/projects/derpfest/files/Pacman/DerpFest-v17-20261214-Pacman-Official-Stable.zip/download",
         "version": "v17",
-        "datetime": 1792164593
+        "datetime": 1797231998
       },
       "changelog_raw_url": "https://raw.githubusercontent.com/DerpFest-AOSP/Updater-Stuff/master/changelog_Pacman.txt",
       "sources": [
@@ -1155,13 +1155,13 @@
       "displayName": "Nothing Phone (2a) Plus",
       "maintainer": "EdwardWu (@bluehomewu)",
       "latest": {
-        "filename": "DerpFest-v17-20261017-PacmanPro-Official-Stable.zip",
-        "id": "9cce763270281de22279bef25cc663149d05ee4590e523223c3198e5f244273d",
+        "filename": "DerpFest-v17-20261214-PacmanPro-Official-Stable.zip",
+        "id": "ce99b8f3d91e9eb7c043c2020eaead61cf5c146b3a5a3be72ed18f84aa16bf7d",
         "romtype": "Official",
-        "size": 3124073049,
-        "url": "https://sourceforge.net/projects/derpfest/files/PacmanPro/DerpFest-v17-20261017-PacmanPro-Official-Stable.zip/download",
+        "size": 3193972340,
+        "url": "https://sourceforge.net/projects/derpfest/files/PacmanPro/DerpFest-v17-20261214-PacmanPro-Official-Stable.zip/download",
         "version": "v17",
-        "datetime": 1792166876
+        "datetime": 1797233838
       },
       "changelog_raw_url": "https://raw.githubusercontent.com/DerpFest-AOSP/Updater-Stuff/master/changelog_PacmanPro.txt",
       "sources": [
