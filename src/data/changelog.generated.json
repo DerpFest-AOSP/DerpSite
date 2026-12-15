@@ -1,7 +1,26 @@
 {
   "since": "2026-11-17",
-  "generatedAt": "2026-12-14T10:45:30.288Z",
+  "generatedAt": "2026-12-15T16:49:40.863Z",
   "days": [
+    {
+      "date": "2026-12-14",
+      "source": "commits",
+      "changes": [
+        "libmedia: Don't charset-detect tags that are already UTF-8",
+        "LineageParts: Move some battery lights defaults back to xml",
+        "ThemePicker: Fix menu key crash on the customization theme",
+        "ThemePicker: Keep the color preview loop on one flow",
+        "ThemePicker: Announce customization options as buttons",
+        "WallpaperPicker2: Fix Back button visibility after window resizing on main homepage",
+        "WallpaperPicker2: Fix next button cut when large font size",
+        "WallpaperPicker2: Move live wallpaper binder work off the main thread",
+        "DerpLauncher: Settle overview blur and scrim together on release",
+        "DerpLauncher: Scale overview settle duration to the remaining scroll",
+        "DerpLauncher: Stop overview scroll scale from disabling TaskView scaling",
+        "DerpLauncher: Reveal picked wallpapers from the long-press menu",
+        "DerpFestCustomizations: Add 9 more screen off animations"
+      ]
+    },
     {
       "date": "2026-12-13",
       "source": "commits",
