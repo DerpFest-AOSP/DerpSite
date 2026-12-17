@@ -1,7 +1,26 @@
 {
   "since": "2026-11-17",
-  "generatedAt": "2026-12-15T16:49:40.863Z",
+  "generatedAt": "2026-12-17T03:15:59.656Z",
   "days": [
+    {
+      "date": "2026-12-16",
+      "source": "commits",
+      "changes": [
+        "a2dp: Skip audio context reconfig for SW codecs",
+        "certification: Update to the Pixel Tablet dev build DP21.261120.006"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "source": "commits",
+      "changes": [
+        "LineageParts: Warn before disabling lock screen",
+        "DerpFestParts: Automatic translation import",
+        "lineage-sdk: Automatic translation import",
+        "sdk: Kill Trust onboarding notification symbols",
+        "Bluetooth: Fix audio interrupts and session state corrupts when codec configuration bypass during streaming"
+      ]
+    },
     {
       "date": "2026-12-14",
       "source": "commits",
