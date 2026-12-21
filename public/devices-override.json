@@ -1,5 +1,24 @@
 [
    {
+    "codename": "benz",
+    "aliases": [
+        "OnePlus Nord CE4"
+    ],
+    "displayName": "OnePlus Nord CE4",
+    "maintainer": "bansubaddie (@Bansuisdead)",
+    "latest": {
+        "filename": "DerpFest-v17-20261221-benz-Official-Stable.zip",
+        "id": "c389470a718cc1afcdd3adad46e0d45bb5a225f68dfc62e574ab1e25e71f349d",
+        "romtype": "Official",
+        "size": 3993038597,
+        "url": "https://drive.google.com/drive/folders/17MtsZ6CmXAbB56hWZOYUlEp8WbiIMmS-?usp=sharing",
+        "version": "17",
+        "datetime": 1797821254
+    },
+    "changelog_raw_url": "https://raw.githubusercontent.com/DerpFest-AOSP/Updater-Stuff/master/changelog_benz.txt",
+    "sources": []
+   },
+   {
     "codename": "instantnoodlep",
     "aliases": [
         "OnePlus 8 Pro"
