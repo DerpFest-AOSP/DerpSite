@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T20:50:06.358Z",
+  "generated_at": "2026-12-22T05:41:22.768Z",
   "primary_repo": "DerpFest-AOSP/Updater-Stuff@master",
   "detected_repos": [
     {
@@ -109,6 +109,30 @@
         {
           "repoFolder": "repo_primary",
           "filePath": "repo_primary/X01BD.json"
+        }
+      ]
+    },
+    {
+      "codename": "benz",
+      "aliases": [
+        "benz"
+      ],
+      "displayName": "benz",
+      "maintainer": "Unknown",
+      "latest": {
+        "filename": "DerpFest-v17-20261221-benz-Official-Stable.zip",
+        "id": "c389470a718cc1afcdd3adad46e0d45bb5a225f68dfc62e574ab1e25e71f349d",
+        "romtype": "Official",
+        "size": 3993038597,
+        "url": "https://sourceforge.net/projects/derpfest/files/benz/DerpFest-v17-20261221-benz-Official-Stable.zip/download",
+        "version": "v17",
+        "datetime": 1797821254
+      },
+      "changelog_raw_url": "https://raw.githubusercontent.com/DerpFest-AOSP/Updater-Stuff/master/changelog_benz.txt",
+      "sources": [
+        {
+          "repoFolder": "repo_primary",
+          "filePath": "repo_primary/benz.json"
         }
       ]
     },
