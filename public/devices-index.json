@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T04:54:19.320Z",
+  "generated_at": "2026-12-23T18:41:36.691Z",
   "primary_repo": "DerpFest-AOSP/Updater-Stuff@master",
   "detected_repos": [
     {
@@ -3199,13 +3199,13 @@
       "displayName": "Xiaomi MI 11 Lite 5G",
       "maintainer": "siergtc (ianchb)",
       "latest": {
-        "filename": "DerpFest-v17-20261219-renoir-Official-Stable.zip",
-        "id": "3b54c2b5194cb39f43268f57eb25a249c4a1ed5a1bcdaf34860fde45311dcdd6",
+        "filename": "DerpFest-v17-20261223-renoir-Official-Stable.zip",
+        "id": "e1e3842aad117252e8ece06dcb4257d1e501054a95c44f2b5afb3083a1dfd440",
         "romtype": "Official",
-        "size": 3827797746,
-        "url": "https://storage.cgtsoft.com/f/d/22Zc2/DerpFest-v17-20261219-renoir-Official-Stable.zip",
-        "version": "17",
-        "datetime": 1797672058
+        "size": 3825013307,
+        "url": "https://storage.cgtsoft.com/f/d/ayqCD/DerpFest-v17-20261223-renoir-Official-Stable.zip",
+        "version": "v17",
+        "datetime": 1798039832
       },
       "changelog_raw_url": "https://raw.githubusercontent.com/DerpFest-AOSP/Updater-Stuff/master/changelog_renoir.txt",
       "sources": [
