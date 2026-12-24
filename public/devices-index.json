@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T18:41:36.691Z",
+  "generated_at": "2026-12-24T04:59:11.297Z",
   "primary_repo": "DerpFest-AOSP/Updater-Stuff@master",
   "detected_repos": [
     {
@@ -816,13 +816,13 @@
       "displayName": "Motorola Edge 20 Pro",
       "maintainer": "vullk4n",
       "latest": {
-        "filename": "DerpFest-v16.2-20260610-pstar-Official-Stable.zip",
-        "id": "1263c0e83c8bd239f1db9011592b6f09c144851103fc75c1afa2d2d3eb2f5d4b",
+        "filename": "DerpFest-v17-20261222-pstar-Official-Stable.zip",
+        "id": "c883e4860067a639ad2ed3dc2020fdf818152d3788b5493294af7a9a1c6defde",
         "romtype": "Official",
-        "size": 2201215713,
-        "url": "https://sourceforge.net/projects/derpfest/files/pstar/DerpFest-v16.2-20260610-pstar-Official-Stable.zip/download",
-        "version": "v16.2",
-        "datetime": 1781110372
+        "size": 2435195806,
+        "url": "https://sourceforge.net/projects/derpfest/files/pstar/DerpFest-v17-20261222-pstar-Official-Stable.zip/download",
+        "version": "v17",
+        "datetime": 1797946617
       },
       "changelog_raw_url": "https://raw.githubusercontent.com/DerpFest-AOSP/Updater-Stuff/master/changelog_pstar.txt",
       "sources": [
@@ -841,13 +841,13 @@
       "displayName": "Motorola Edge S",
       "maintainer": "vullk4n",
       "latest": {
-        "filename": "DerpFest-v16.2-20260610-nio-Official-Stable.zip",
-        "id": "9f237d7fa468cb3e5602af0dd01d1474f02575e82ad3c151bbaf9c8c8a390c6b",
+        "filename": "DerpFest-v17-20261222-nio-Official-Stable.zip",
+        "id": "1b9d66aea3dc9cef055c66df48accf978cb62a4725df6f109edfb0b151d557bb",
         "romtype": "Official",
-        "size": 2204547850,
-        "url": "https://sourceforge.net/projects/derpfest/files/nio/DerpFest-v16.2-20260610-nio-Official-Stable.zip/download",
-        "version": "v16.2",
-        "datetime": 1781137299
+        "size": 2438756243,
+        "url": "https://sourceforge.net/projects/derpfest/files/nio/DerpFest-v17-20261222-nio-Official-Stable.zip/download",
+        "version": "v17",
+        "datetime": 1797960903
       },
       "changelog_raw_url": "https://raw.githubusercontent.com/DerpFest-AOSP/Updater-Stuff/master/changelog_nio.txt",
       "sources": [
