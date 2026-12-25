@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:20:05.878Z",
+  "generated_at": "2026-12-25T04:46:59.664Z",
   "primary_repo": "DerpFest-AOSP/Updater-Stuff@master",
   "detected_repos": [
     {
@@ -2225,13 +2225,13 @@
       "displayName": "Redmi Note 10 Pro & Pro Max",
       "maintainer": "stahed",
       "latest": {
-        "filename": "DerpFest-v17-20261115-sweet-Official-Stable.zip",
-        "id": "efa6daf0de1ee892b2c787ddb42191f3e843f55810db1205b297200a74f901d2",
+        "filename": "DerpFest-v17-20261224-sweet-Official-Stable.zip",
+        "id": "b11dfbff938f7449518e28065c160fc4a93edcbe500f0f930dc8810d348c9e68",
         "romtype": "Official",
-        "size": 3351600901,
-        "url": "https://sourceforge.net/projects/derpfest/files/sweet/DerpFest-v17-20261115-sweet-Official-Stable.zip/download",
+        "size": 3328234627,
+        "url": "https://sourceforge.net/projects/derpfest/files/sweet/DerpFest-v17-20261224-sweet-Official-Stable.zip/download",
         "version": "v17",
-        "datetime": 1794753144
+        "datetime": 1798140573
       },
       "changelog_raw_url": "https://raw.githubusercontent.com/DerpFest-AOSP/Updater-Stuff/master/changelog_sweet.txt",
       "sources": [
